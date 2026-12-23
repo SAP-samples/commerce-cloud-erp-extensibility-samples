@@ -1,0 +1,12 @@
+{
+  "id": "00ba9120-f829-4810-abdf-64bb61e8cfc9",
+  "type": "FUNCTION",
+  "name": "s4salespriceOutboundFunction",
+  "binaryResources": [
+    {
+      "id": "s4salespriceoutbound",
+      "type": "ZIP",
+      "size": 3634
+    }
+  ]
+}
