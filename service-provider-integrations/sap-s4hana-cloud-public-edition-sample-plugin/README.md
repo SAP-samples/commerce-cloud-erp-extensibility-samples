@@ -11,7 +11,7 @@ For Price Determination, the plugin integrates with the `Determine Prices by Ext
 For detailed guidance on integrating SAP Commerce Cloud, cloud ERP edition with external service providers, refer to the following pages:
 
 - SAP S/4HANA Order Simulation (calculation service providers): [Cart and Checkout Calculation](https://help.sap.com/docs/CC_CEE/ad2d84908ea94e9a83c3a8e7c3e41646/e982613a3a4147cc8e3bedc4df10a249.html)
-- SAP S/4HANA Price Determination (price determination service providers): [Price Determination](https://help.sap.com/docs/CC_CEE/ad2d84908ea94e9a83c3a8e7c3e41646/24225aaa96c34e64884b0e5f0804c0ad.html)
+- SAP S/4HANA Price Determination (price determination service providers): [Price Determination](https://help.sap.com/docs/CC_CEE/ad2d84908ea94e9a83c3a8e7c3e41646/c819a03166784014bc6014460cbd7562.html)
 
 To learn more about the SAP S/4HANA Cloud Public Edition Sample Plugin, visit [SAP S/4HANA Sample Plugin](https://help.sap.com/docs/CC_CEE/ad2d84908ea94e9a83c3a8e7c3e41646/c1090a4d762c4f79a34fb9400cdd3891.html).
 
