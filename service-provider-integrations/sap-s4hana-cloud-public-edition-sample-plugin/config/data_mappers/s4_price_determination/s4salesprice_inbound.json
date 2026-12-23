@@ -110,6 +110,22 @@
                   "attributes": []
                 },
                 {
+                  "name": "PricingDate",
+                  "path": "data.value.PricingDate",
+                  "dataType": "STRING",
+                  "required": false,
+                  "multiple": false,
+                  "attributes": []
+                },
+                {
+                  "name": "PricingProcedure",
+                  "path": "data.value.PricingProcedure",
+                  "dataType": "STRING",
+                  "required": false,
+                  "multiple": false,
+                  "attributes": []
+                },
+                {
                   "name": "TransactionCurrency",
                   "path": "data.value.TransactionCurrency",
                   "dataType": "STRING",
@@ -150,6 +166,46 @@
                   "attributes": []
                 },
                 {
+                  "name": "NetPriceAmount",
+                  "path": "data.value.NetPriceAmount",
+                  "dataType": "NUMBER",
+                  "required": false,
+                  "multiple": false,
+                  "attributes": []
+                },
+                {
+                  "name": "NetPriceQuantity",
+                  "path": "data.value.NetPriceQuantity",
+                  "dataType": "NUMBER",
+                  "required": false,
+                  "multiple": false,
+                  "attributes": []
+                },
+                {
+                  "name": "NetPriceQuantityUnitSAPCode",
+                  "path": "data.value.NetPriceQuantityUnitSAPCode",
+                  "dataType": "STRING",
+                  "required": false,
+                  "multiple": false,
+                  "attributes": []
+                },
+                {
+                  "name": "NetPriceQuantityUnitISOCode",
+                  "path": "data.value.NetPriceQuantityUnitISOCode",
+                  "dataType": "STRING",
+                  "required": false,
+                  "multiple": false,
+                  "attributes": []
+                },
+                {
+                  "name": "PricingHasError",
+                  "path": "data.value.PricingHasError",
+                  "dataType": "BOOLEAN",
+                  "required": false,
+                  "multiple": false,
+                  "attributes": []
+                },
+                {
                   "name": "_SalesPriceElements",
                   "path": "data.value._SalesPriceElements",
                   "dataType": "OBJECT",
@@ -181,9 +237,9 @@
                       "attributes": []
                     },
                     {
-                      "name": "ConditionAmount",
-                      "path": "data.value._SalesPriceElements.ConditionAmount",
-                      "dataType": "NUMBER",
+                      "name": "PriceElementDescription",
+                      "path": "data.value._SalesPriceElements.PriceElementDescription",
+                      "dataType": "STRING",
                       "required": false,
                       "multiple": false,
                       "attributes": []
@@ -191,6 +247,22 @@
                     {
                       "name": "ConditionRateAmount",
                       "path": "data.value._SalesPriceElements.ConditionRateAmount",
+                      "dataType": "NUMBER",
+                      "required": false,
+                      "multiple": false,
+                      "attributes": []
+                    },
+                    {
+                      "name": "ConditionCurrency",
+                      "path": "data.value._SalesPriceElements.ConditionCurrency",
+                      "dataType": "STRING",
+                      "required": false,
+                      "multiple": false,
+                      "attributes": []
+                    },
+                    {
+                      "name": "ConditionAmount",
+                      "path": "data.value._SalesPriceElements.ConditionAmount",
                       "dataType": "NUMBER",
                       "required": false,
                       "multiple": false,
@@ -220,14 +292,7 @@
                       "multiple": false,
                       "attributes": []
                     },
-                    {
-                      "name": "ConditionCurrency",
-                      "path": "data.value._SalesPriceElements.ConditionCurrency",
-                      "dataType": "STRING",
-                      "required": false,
-                      "multiple": false,
-                      "attributes": []
-                    },
+
                     {
                       "name": "TransactionCurrency",
                       "path": "data.value._SalesPriceElements.TransactionCurrency",
@@ -294,46 +359,6 @@
                       "attributes": []
                     }
                   ]
-                },
-                {
-                  "name": "NetPriceAmount",
-                  "path": "data.value.NetPriceAmount",
-                  "dataType": "NUMBER",
-                  "required": false,
-                  "multiple": false,
-                  "attributes": []
-                },
-                {
-                  "name": "NetPriceQuantity",
-                  "path": "data.value.NetPriceQuantity",
-                  "dataType": "NUMBER",
-                  "required": false,
-                  "multiple": false,
-                  "attributes": []
-                },
-                {
-                  "name": "NetPriceQuantityUnitSAPCode",
-                  "path": "data.value.NetPriceQuantityUnitSAPCode",
-                  "dataType": "STRING",
-                  "required": false,
-                  "multiple": false,
-                  "attributes": []
-                },
-                {
-                  "name": "NetPriceQuantityUnitISOCode",
-                  "path": "data.value.NetPriceQuantityUnitISOCode",
-                  "dataType": "STRING",
-                  "required": false,
-                  "multiple": false,
-                  "attributes": []
-                },
-                {
-                  "name": "PricingHasError",
-                  "path": "data.value.PricingHasError",
-                  "dataType": "BOOLEAN",
-                  "required": false,
-                  "multiple": false,
-                  "attributes": []
                 }
               ]
             }
