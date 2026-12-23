@@ -1,5 +1,5 @@
 {
-  "name": "S4 Retrieve Sales Price",
+  "name": "S4SalesPrice",
   "id": "5f31b656-6cf3-4489-b839-e2f65dcd0a8c",
   "type": "SYNCHRONOUS_EXTENSION",
   "extensionPointId": "sap.ccm.pricing.determinePrices.determinePrices",
